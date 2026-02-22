@@ -1,0 +1,22 @@
+#PATH-POINTS-START Right341
+-46.808, -14.335, 89.54
+-44.808, -14.337, 86.657
+-42.808, -14.346, 83.675
+-40.809, -14.38, 80.582
+-38.811, -14.471, 77.366
+-36.822, -14.676, 74.011
+-34.867, -15.09, 70.498
+-32.991, -15.779, 66.801
+-31.215, -16.696, 62.886
+-29.509, -17.74, 58.709
+-27.838, -18.838, 54.21
+-26.212, -20.002, 49.304
+-24.623, -21.217, 43.851
+-23.048, -22.449, 37.615
+-21.582, -23.805, 30.129
+-20.104, -25.151, 20
+-19.768, -25.434, 0
+-19.768, -25.434, 0
+-4.478, -38.327, 0
+endData
+#PATH.JERRYIO-DATA {"appVersion":"0.10.0","format":"LemLib Tarball v0.5","gc":{"robotWidth":13.5,"robotHeight":18,"robotIsHolonomic":false,"showRobot":false,"uol":2.54,"pointDensity":2,"controlMagnetDistance":1.968503937007874,"fieldImage":{"displayName":"V5RC 2026 - Push Back","signature":"V5RC-PushBack-H2H-TopDownHighlighted-TileColor66_71","origin":{"__type":"built-in"}},"coordinateSystem":"VEX Gaming Positioning System"},"paths":[{"segments":[{"controls":[{"uid":"r2PzXjjDvF","x":-46.80815366186794,"y":-14.335451095616053,"lock":false,"visible":true,"heading":90,"__type":"end-point"},{"uid":"CAahztZHdC","x":-35.10409730564988,"y":-14.335451095616053,"lock":false,"visible":true,"__type":"control"},{"uid":"j6UY98JGsH","x":-34.499,"y":-14.335,"lock":false,"visible":true,"__type":"control"},{"uid":"C5NbgI7jlJ","x":-27.032334301361566,"y":-19.38030297329625,"lock":false,"visible":true,"heading":125,"__type":"end-point"}],"speedProfiles":[],"lookaheadKeyframes":[],"uid":"tbVQUziuXR"},{"controls":[{"uid":"C5NbgI7jlJ","x":-27.032334301361566,"y":-19.38030297329625,"lock":false,"visible":true,"heading":125,"__type":"end-point"},{"uid":"8IsU28Wwuq","x":-19.565953522394874,"y":-25.03053707629807,"lock":false,"visible":true,"__type":"control"},{"uid":"393j9IVxUb","x":-23.500937986985427,"y":-22.306317062350765,"lock":false,"visible":true,"__type":"control"},{"uid":"pZ5oQN9f1H","x":-19.767747597502083,"y":-25.43412522651249,"lock":false,"visible":true,"heading":125,"__type":"end-point"}],"speedProfiles":[],"lookaheadKeyframes":[],"uid":"XGG2z5baS8"}],"pc":{"speedLimit":{"minLimit":{"value":0,"label":"0"},"maxLimit":{"value":127,"label":"127"},"step":1,"from":20,"to":110},"bentRateApplicableRange":{"minLimit":{"value":0,"label":"0"},"maxLimit":{"value":1,"label":"1"},"step":0.001,"from":0,"to":0.1},"maxDecelerationRate":127},"name":"Right341","uid":"Gqmje7vTS4","lock":false,"visible":true}]}
